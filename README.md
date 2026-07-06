@@ -6,6 +6,7 @@ This project demonstrates the critical Data Engineering mindset shift required b
 
 🧠 The Engineering Concept
 When processing millions of records, standard Python for loops become a severe bottleneck. This project was built in two phases to benchmark and solve this exact problem, ultimately wrapping the optimized solution in a production-ready REST API.
+
 Phase 1: The Bottleneck (Pure Python Implementation)
 In the initial iteration, the engine simulated 5,000,000 server response logs. To find statistical anomalies (Z-Score > 3), it utilized standard Python lists and for loops.
 The Math: Calculated the Mean and Standard Deviation using iterative summation.
